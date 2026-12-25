@@ -168,9 +168,11 @@ Screen benchmarks only. Sample actual backgrounds. Proof print separately.
 
 ## 7 · Fill the templates
 
-Choose a base and one compatible treatment for the poster. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
+Choose one base from ImageGen production prompt, Seven-line base or Event and announcement. Use Style studies to explore a direction if needed. Fold one compatible treatment into the chosen base. Keep the purpose notes out of the prompt. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
 
 ### ImageGen production prompt
+
+**Purpose.** Use this detailed base when the brief includes several references or precise visual constraints. Assign each image a job and separate the exact printed words from instructions about how to draw them.
 
 - For complex requests, use short labeled lines instead of one long paragraph.
 
@@ -192,6 +194,8 @@ Avoid: <negative constraints>
 
 ### Seven-line base
 
+**Purpose.** Use this compact base when the brief has one clear idea. Each line captures a design decision so that even a short prompt specifies where the copy belongs.
+
 Format, subject, style, exact wording, typography, palette, and exclusions.
 
 ~~~text
@@ -206,11 +210,15 @@ Avoid [unwanted effects], additional text, mockups, watermarks.
 
 ### Style studies
 
+**Purpose.** Use this list when the visual direction is open. Hold the subject and copy steady to judge what a change of style contributes. Carry the chosen qualities into the base prompt.
+
 Minimalism / maximalism / futuristic / vector / collage / retro / cyberpunk / pop art / glass / clay / pixel / editorial / Y2K / Swiss / surrealism / bohemian / Victorian / graffiti / aurora / handwriting.
 
 Vary style alone to compare treatments. Try [style A] with [specific property of B] or restyle [reference].
 
 ### Period print
+
+**Purpose.** Use this treatment when the poster should evoke a particular time and place. Match lettering, ink choices and surface texture to the printing process of that era.
 
 Specify poster type, era, subject, colors, lettering, print look, exact title, and format.
 
@@ -223,6 +231,8 @@ Specify poster type, era, subject, colors, lettering, print look, exact title, a
 1900 Art Nouveau / 1925 Art Deco / 1930 Bauhaus / 1955 midcentury / 1968 psychedelic / 1975 retro / 1985 neon / 1995 rave. Change decade alone. Try lithographic grain, screenprint misregistration, dry letterpress or photocopied halftone.
 
 ### Event and announcement
+
+**Purpose.** Use this base when readers need practical details to act. Give the headline, supporting information and logistics distinct locations so the artwork leaves room for every required fact.
 
 Combine subject, exact text, layout, style, color, and aspect ratio in a single prompt.
 
@@ -239,6 +249,8 @@ Café [special / price] · sale [offer / deadline] · workshop [skill / material
 
 ### Editorial portrait · oversized letter
 
+**Purpose.** Use this treatment when a portrait and a title share the spotlight. A large letter from the title creates depth behind the figure and ties the portrait to the wording.
+
 - Subject: [Model, outfit, pose]
 - Headline: [Your title]
 - Accent color: [Your color]
@@ -253,6 +265,8 @@ An adult East Asian female model reclining naturally in a stylish designer armch
 Photography: A realistic adult fashion model with natural skin texture, elegant proportions, sophisticated styling, and authentic fabric details. Soft studio lighting, refined editorial photography.
 
 ### Photography with hand-drawn elements
+
+**Purpose.** Use this treatment to suggest movement or imagination within a photograph. Extend a real contour into a drawn line so the illustration feels connected to the subject.
 
 [Customize]
 - Subject: [Model, outfit, pose]
@@ -269,6 +283,8 @@ Avoid existing magazine logos, rigid layouts, excessive text, random scribbles, 
 
 ### Type interacting with the subject
 
+**Purpose.** Use this treatment when the title can participate in the scene. Choose one spatial effect that reinforces the idea and keeps the words readable.
+
 TITLE: [insert title]
 SUBJECT: [describe the model, outfit, hairstyle and pose]
 CORE VISUAL DEVICE: [optical refraction / breaking through a physical frame / graphic overlay / giant typography environment / other spatial interaction]
@@ -284,6 +300,8 @@ Avoid meaningless filler text, excessive decoration, numbered labels, Vol or Iss
 
 ### Photo and layered paper
 
+**Purpose.** Use this treatment to show how a recognizable scene translates into cut shapes. Repeat the silhouette and spatial relationships so the viewer can compare the photograph with its paper interpretation.
+
 Turn a supplied photo into a split composition. Preserve the original subject in one section, reinterpret it as layered paper art in another, and use a reduced palette, negative space, and restrained editorial text to keep the subject readable.
 
 [photo] · [subject] · "[title]" · [2–4 approved supporting groups where supplied]
@@ -298,6 +316,8 @@ Avoid glossy plastic 3D effects, cheap craft-paper looks, neon colors, and compl
 Integrate the typography into the composition so it interacts with the paper-cut forms. Align it along paper edges, silhouettes, geometric axes, or negative space. You may use horizontal, vertical, or rotated text, wide letter spacing, edge alignment, corner placement, cross-block placement, embedded text, or masked overlaps. The main title can have a subtle paper-cut or folded-paper character, while the supporting text should stay thin, modern, and restrained.
 
 ### Photo and miniature painting
+
+**Purpose.** Use this treatment for a quiet visual echo of a photograph. Isolate one memorable detail in a small painted study and let the surrounding paper give the caption room.
 
 [photo above, equal halves] · [preserve pose, face, light and spatial relationships, extend surroundings only]. Below, center [subject] at 10–20% of lower half on warm rough paper. Loose handmade acrylic shapes in ≤4 sampled colors. Beneath, "[caption]" in small lowercase Cormorant Garamond Italic, #6B665C, tracking +40–60, centered, no effects.
 
