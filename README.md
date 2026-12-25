@@ -4,9 +4,14 @@ Design one English poster with all lettering and art generated together. The ski
 
 [Install through ChatGPT](https://chatgpt.com/?q=Install%20English%20Poster%20Studio%20from%20https%3A%2F%2Fgithub.com%2FShancypolo%2Fenglish-poster-studio%20verbatim%20using%20the%20Plugin%20Creator%20plugin.%20Follow%20README.md.%20Use%20only%20the%20cloud%20browser%20for%20GitHub.%20Do%20not%20control%20my%20browser%20or%20computer.%20After%20verified%20installation%2C%20return%20a%20prefilled%20ChatGPT%20link%20choosing%20English%20Poster%20Studio%20in%20the%20prompt.%20Say%3A%20Try%20creating%20a%20poster%20here.%20Remember%20to%20use%20this%20plugin%20the%20next%20time%20you%20create%20a%20poster.) · [Read the skill](SKILL.md)
 
-Open the installation link and, if prompted, send the prefilled request in a ChatGPT session with Plugin Creator and cloud browsing available. The public skill becomes a private plugin in your own workspace. Your poster brief stays out of this repository.
+## Install and start a poster
 
-The self-contained workflow includes reusable poster prompts, brief-specific inspiration research, typography and palette planning, and a visual proofing checklist. The references below are credits only. If the prompt is already running when the link opens, there is no need to send it twice.
+1. Open **Install through ChatGPT** above. Check the prefilled request and press **Send** once. Use a session with Plugin Creator and cloud browsing.
+2. Open the private plugin page returned by ChatGPT. If it shows **Connect**, click it. **Try in chat** appears once connected. A saved package alone does not confirm activation.
+3. Click **Try in chat**. Look for the English Poster Studio chip in the composer. Append your brief to the prefilled prompt or send it and answer the questions. Keep the chip in place.
+4. If a text-only link opens regular Chat or the assistant says the plugin is unavailable, use the plugin page and **Try in chat**. The words “English Poster Studio” in a prompt alone may leave the plugin unselected.
+
+To uninstall, open the plugin’s **More actions** menu and select **Disconnect**. This keeps the private package available for reinstallation. Your poster brief stays out of this repository.
 
 ## Installation instructions for the AI
 
@@ -14,9 +19,10 @@ The self-contained workflow includes reusable poster prompts, brief-specific ins
 2. Retrieve the complete [raw SKILL.md](https://raw.githubusercontent.com/Shancypolo/english-poster-studio/d1f2f5edb1b986aad6a1e643ff079d3f7d422246/SKILL.md) pinned to this release. A cached main-branch URL can return an older version. Use the original file bytes, including YAML front matter, whitespace and final newline. Do not use rendered HTML, paraphrase the skill or install the README. Verify SHA-256 against the value below. If the raw URL fails, is truncated or fails verification, use the cloud workspace to retrieve the repository archive or GitHub Contents API response and extract the original bytes. Stop if exact retrieval or verification is impossible.
 3. Package the unchanged file at `skills/english-poster-studio/SKILL.md`. Add `skills/english-poster-studio/agents/openai.yaml` with the two lines shown below. Create the minimal plugin manifest using Plugin Creator's current requirements. Set the name to `english-poster-studio`, display name to English Poster Studio and version to 7.3.0 for a new install. Default prompt should explicitly invoke English Poster Studio and ask for a poster brief. Include no external app connection, MCP server, hooks or executable scripts.
 4. Check for an existing matching private plugin, including an uninstalled one, before creating a duplicate. If identical, reuse it and reinstall if needed. Update only a verified earlier version of this same plugin when authorized. Preserve unrelated or customized plugins. Create a private plugin with Plugin Creator when needed. Read back the saved skill and verify its hash. Check installation status separately from package creation. If user activation is still required, provide the returned activation link and describe what remains. Never claim installation until confirmed.
-5. After successful installation, return the two lines below. Use a host-provided plugin-selected composer link if the host supplies one with the same prefilled request. Otherwise use the link here, which explicitly chooses the plugin by name in the prompt. If a plugin chip is needed, also offer the installed plugin's Try in chat action. Do not invent URL parameters or claim a chip was selected without verification.
+5. Return the actual private plugin page from Plugin Creator as the primary **Try creating a poster here** link. Explain that the user should click **Connect** if shown, then **Try in chat** to load a prefilled prompt with the plugin selected. If activation is unknown, give those steps immediately. Do not use a cloud browser’s signed-out view to infer the user’s connection state.
+6. After verified installation, also return a prefilled composer link. Prefer a host-provided link that selects the plugin. If only the following text link is available, explicitly label its limitation. Do not invent URL parameters.
 
-[Try creating a poster here.](https://chatgpt.com/?q=Use%20the%20English%20Poster%20Studio%20plugin%20to%20create%20a%20one-page%20English%20poster.%20Ask%20me%20for%20my%20brief.)  
+[Optional text-only prompt · may require selecting the plugin manually](https://chatgpt.com/?q=Use%20the%20English%20Poster%20Studio%20plugin%20to%20create%20a%20one-page%20English%20poster.%20Ask%20me%20for%20my%20brief.)  
 Remember to use this plugin the next time you create a poster.
 
 ## Verification
