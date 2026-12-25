@@ -38,11 +38,11 @@ Extract supplied facts first. Ask up to five essential questions. In one paragra
 
 ## 2 · Prepare exact copy
 
-Build a line-by-line copy sheet for both generation and proofreading.
+Build a line-by-line copy sheet for both generation and proofreading. Group related lines into blocks and label each block header, subtitle or body. Apply the limits in step 5 before generating.
 
 Use the brief’s format when specified. Leave unspecified dimensions open. Ask for physical dimensions only when needed for production.
 
-For unfinished copy only, propose three headlines (≤6 words), subhead (<12), up to three detail lines and an action. Aim near 25 words without dropping facts. Preserve approved wording. Never invent dates, sponsors or credentials.
+For unfinished copy only, propose three headline options and select one (≤6 words). Add a subhead (<12), up to three detail lines and an action. Aim near 25 words without dropping facts. Preserve approved wording. Never invent dates, sponsors or credentials.
 
 Every line of text in quotes, where each line goes, the scene, the colors and the lettering style.
 
@@ -118,6 +118,14 @@ One focal subject, one headline area, and a simpler background.
 
 Assess the letterforms first, then record a specification for each text role.
 
+| Font role | Maximum blocks per poster |
+|---|---:|
+| Header | 2 |
+| Subtitle | 4 |
+| Body | 6 |
+
+Use fewer blocks when possible. A block is one visually grouped passage in a single role. A headline spanning three lines counts once. Two separately placed captions count twice. Count every block by its visual role, even when roles share a typeface. Changes in color, weight or family never reset a limit. Group related details without dropping required copy.
+
 Set a clear type style and hierarchy, keep the number of font treatments limited, and change one design element at a time when refining.
 
 - **Authority and fit:** Which faces, weights, and roles are established? Do they fit the product and selected world, or are they unexamined defaults? Is every family necessary?
@@ -182,7 +190,7 @@ Screen benchmarks only. Sample actual backgrounds. Proof print separately.
 
 ## 7 · Fill the templates
 
-Choose one base. Style studies help refine the direction. Add a portrait or type treatment only if it serves the brief. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
+Choose one base. Style studies help refine the direction. Add a portrait or type treatment only if it serves the brief. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Include the block assignments and all three limits in the prompt as layout instructions. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
 
 ### ImageGen production prompt
 
@@ -284,6 +292,8 @@ Avoid meaningless filler text, excessive decoration, numbered labels, Vol or Iss
 ## 8 · Inspect the poster
 
 Check for visible defects, distinguish deliberate choices from errors, then test which elements earn their space.
+
+Recount the visible blocks after every render. Record header __/2, subtitle __/4 and body __/6 in proof notes only. Any excess blocks prevent approval. Regroup related text, revise the whole page and check again.
 
 Inspect the complete page at its intended viewing distance, then examine native-resolution detail crops. Blindly transcribe and compare every character, digit, punctuation mark and extra word. Check edges, alignment, kerning, likeness, anatomy, small requested illustrations and all facts. OCR alone fails.
 
