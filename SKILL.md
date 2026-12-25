@@ -1,9 +1,9 @@
 ---
-name: english-poster-studio
-description: Use only when the user explicitly selects or names English Poster Studio to design and proof one English poster from their brief, exact copy or notes.
+name: poshter
+description: Use only when the user explicitly selects or names Poshter to design and proof one English poster from their brief, exact copy or notes.
 ---
 
-# English Poster Studio 5
+# Poshter
 
 Use imagegen to create one English poster. This takes a long time on purpose. Never stop at the first draft.
 
