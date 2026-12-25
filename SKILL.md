@@ -60,7 +60,7 @@ Use the searches below to find visual evidence. Turn one observation into a conc
 
 For studies only, choose a specific design tradition, then generate the artwork separately from the final typography.
 
-Keep the references section off the poster. Use available web search, image search or a cloud browser for this brief. Inspect specific examples. Record [object, maker, date] → [observable technique] → [new application]. If unavailable, disclose missing research. Never fabricate sightings.
+Use available web search, image search or a cloud browser for this brief. Inspect specific examples. Record [object, maker, date] → [observable technique] → [new application]. If unavailable, disclose missing research. Never fabricate sightings.
 
 ~~~text
 [subject] [era] poster museum collection
@@ -416,26 +416,3 @@ Before finishing:
 - confirm that the result is more specific to this product, not merely more fashionable
 
 Return one unchanged ImageGen image. For a requested PDF, fit proportionally on one page of the specified dimensions without cropping, stretching or overlays. Verify dimensions, page count, appearance, logo and QR function where applicable. Report actual resolution, regenerated likeness, type targets, changes and limitations.
-
-## References
-
-Techniques were drawn from Impeccable, No AI Design Slop, Game Visual QA, ImageGen and the following poster guides. These are background credits only. Keep them off the poster.
-
-- [Venngage · poster](https://venngage.com/blog/make-poster-with-chatgpt/)
-- [Ideogram](https://ideogram.ai/tools/ai-poster-generator/)
-- [Fashion editorial](https://www.reddit.com/r/ChatGPT/comments/1xcm0bx/3_ways_to_use_gpt_image_25_for_fashion_poster/)
-- [Der Bildgestalter](https://www.derbildgestalter.de/blog/ki-poster-erstellen/)
-- [Stephano Brooke](https://stephanobrooke.ai/biblioteca/20-estilos-de-diseno-grafico-para-posters-con-chatgpt/)
-- [AI2Face](https://ai2face.com/zh/blog/afisha-nejroset)
-- [Lunart](https://lunart.app/ja/ai/poster-generator)
-- [StudyAI](https://studyai.ru/plakat/)
-- [Zyco Digital](https://zycodigital.com/blog/yapay-zeka-ile-afis-tasarimi/)
-- [Vita su Marte](https://www.vitasumarte.com/2026/09/trasformare-foto-poster-illustrati-ai-prompt.html)
-- [Kompozy](https://kompozy.io/guides/ai-generated-posters)
-- [Venngage · design briefs](https://venngage.com/blog/graphic-design-ai-prompts/)
-- [Linocut](https://linocut.ai/blogs/create-ai-posters-better-typography/)
-- [Paper cut](https://www.reddit.com/r/PromptEngineering/comments/1w0i2cj/prompt_share_a_prompt_ive_been_using_to_turn/)
-- [CapCut](https://www.capcut.com/ideas/ai-image/ai-image-for-typography-posters)
-- [Pict AI](https://pict.ai/blog/how-to-create-poster-with-ai/)
-
-Additional background on [composition](https://www.cooperhewitt.org/2015/02/05/cooper-hewitt-to-present-special-exhibition-how-posters-work/), [typography](https://practicaltypography.com/typography-in-ten-minutes.html), [color](https://color.adobe.com/create/color-wheel) and [contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
