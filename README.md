@@ -11,13 +11,15 @@ Design one English poster with all lettering and art generated together. The ski
 3. Click **Try in chat**. Look for the English Poster Studio chip in the composer. Append your brief to the prefilled prompt or send it and answer the questions. Keep the chip in place.
 4. If a text-only link opens regular Chat or the assistant says the plugin is unavailable, use the plugin page and **Try in chat**. The words “English Poster Studio” in a prompt alone may leave the plugin unselected.
 
+If ChatGPT stops after an image, send **Continue** in that same chat. The skill resumes proofing and any requested exports from the latest image.
+
 To uninstall, open the plugin’s **More actions** menu and select **Disconnect**. This keeps the private package available for reinstallation. Your poster brief stays out of this repository.
 
 ## Installation instructions for the AI
 
 1. Use the cloud browser for GitHub access. Do not operate the user's browser, desktop or computer. Use the Plugin Creator plugin and its cloud workspace for packaging. No local installation, GitHub credentials or API keys are needed.
-2. Retrieve the complete [raw SKILL.md](https://raw.githubusercontent.com/Shancypolo/english-poster-studio/d1f2f5edb1b986aad6a1e643ff079d3f7d422246/SKILL.md) pinned to this release. A cached main-branch URL can return an older version. Use the original file bytes, including YAML front matter, whitespace and final newline. Do not use rendered HTML, paraphrase the skill or install the README. Verify SHA-256 against the value below. If the raw URL fails, is truncated or fails verification, use the cloud workspace to retrieve the repository archive or GitHub Contents API response and extract the original bytes. Stop if exact retrieval or verification is impossible.
-3. Package the unchanged file at `skills/english-poster-studio/SKILL.md`. Add `skills/english-poster-studio/agents/openai.yaml` with the two lines shown below. Create the minimal plugin manifest using Plugin Creator's current requirements. Set the name to `english-poster-studio`, display name to English Poster Studio and version to 7.3.0 for a new install. Default prompt should explicitly invoke English Poster Studio and ask for a poster brief. Include no external app connection, MCP server, hooks or executable scripts.
+2. Retrieve the complete [raw SKILL.md](https://raw.githubusercontent.com/Shancypolo/english-poster-studio/78d0b7aa4204e3f832ccc91d26bf3899a0bfee45/SKILL.md) pinned to this release. A cached main-branch URL can return an older version. Use the original file bytes, including YAML front matter, whitespace and final newline. Do not use rendered HTML, paraphrase the skill or install the README. Verify SHA-256 against the value below. If the raw URL fails, is truncated or fails verification, use the cloud workspace to retrieve the repository archive or GitHub Contents API response and extract the original bytes. Stop if exact retrieval or verification is impossible.
+3. Package the unchanged file at `skills/english-poster-studio/SKILL.md`. Add `skills/english-poster-studio/agents/openai.yaml` with the two lines shown below. Create the minimal plugin manifest using Plugin Creator's current requirements. Set the name to `english-poster-studio`, display name to English Poster Studio and version to 7.3.1 for a new install. Default prompt should explicitly invoke English Poster Studio and ask for a poster brief. Include no external app connection, MCP server, hooks or executable scripts.
 4. Check for an existing matching private plugin, including an uninstalled one, before creating a duplicate. If identical, reuse it and reinstall if needed. Update only a verified earlier version of this same plugin when authorized. Preserve unrelated or customized plugins. Create a private plugin with Plugin Creator when needed. Read back the saved skill and verify its hash. Check installation status separately from package creation. If user activation is still required, provide the returned activation link and describe what remains. Never claim installation until confirmed.
 5. Return the actual private plugin page from Plugin Creator as the primary **Try creating a poster here** link. Explain that the user should click **Connect** if shown, then **Try in chat** to load a prefilled prompt with the plugin selected. If activation is unknown, give those steps immediately. Do not use a cloud browser’s signed-out view to infer the user’s connection state.
 6. After verified installation, also return a prefilled composer link. Prefer a host-provided link that selects the plugin. If only the following text link is available, explicitly label its limitation. Do not invent URL parameters.
@@ -30,7 +32,7 @@ Remember to use this plugin the next time you create a poster.
 SHA-256 of the raw skill file
 
 ```text
-5460d00b73df2236cee7d8bb5c4c113bf5bfdfe5c90180d21a32167d48a1615d
+65b0714543805f0526d47f4aac8ae3c49a9a4f91fb99be18ca0dba580651f79c
 ```
 
 Invocation policy
