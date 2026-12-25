@@ -15,6 +15,8 @@ All art, portraits, logos, small illustrations and every line of type together i
 
 ## 1 · Prepare the brief
 
+Use the questions below to separate fixed requirements from creative choices.
+
 State the purpose and audience, format, layout, visual style, and what to avoid.
 
 I need a poster for [purpose]. Audience: [who]. Where it will be seen: [hallway / shop window].
@@ -34,6 +36,8 @@ Extract supplied facts first. Ask up to five essential questions. In one paragra
 
 ## 2 · Prepare exact copy
 
+Build a line-by-line copy sheet for both generation and proofreading.
+
 Use the brief’s format when specified. Leave unspecified dimensions open. Ask for physical dimensions only when needed for production.
 
 For unfinished copy only, propose three headlines (≤6 words), subhead (<12), up to three detail lines and an action. Aim near 25 words without dropping facts. Preserve approved wording. Never invent dates, sponsors or credentials.
@@ -51,6 +55,8 @@ No other text.
 Assign a role to each line of copy, then check the rendered characters before selecting a result.
 
 ## 3 · Develop the art direction
+
+Use the searches below to find visual evidence. Turn one observation into a concrete design decision.
 
 For studies only, choose a specific design tradition, then generate the artwork separately from the final typography.
 
@@ -89,6 +95,8 @@ The prompt establishes hierarchy, one main visual effect, and a restrained palet
 
 ## 4 · Compose the page
 
+Check grouping and spacing before adding decorative elements.
+
 Specify the poster’s use, visual style, color palette, focal point, margins, and a clear area for the headline.
 
 - **Grouping:** Are related items close and distinct groups separated, or are containers compensating for weak proximity?
@@ -105,6 +113,8 @@ Specify the poster’s use, visual style, color palette, focal point, margins, a
 One focal subject, one headline area, and a simpler background.
 
 ## 5 · Set typography
+
+Assess the letterforms first, then record a specification for each text role.
 
 Set a clear type style and hierarchy, keep the number of font treatments limited, and change one design element at a time when refining.
 
@@ -139,6 +149,8 @@ Test font pairing, scale, and spacing.
 
 ## 6 · Choose color and material
 
+Use the palette to establish mood, then test each text color against its background.
+
 Find a color palette online for this poster. Search by subject, era, material and mood. Inspect the actual swatches or a relevant print, photograph or artwork. Record the palette’s source and hex values in the working notes. Map its colors to the ground, type and accent roles below. Preserve specified brand colors. Adjust values for legibility against the actual artwork. If online lookup is unavailable, disclose that and derive a provisional palette from the brief or supplied imagery.
 
 Introduce color as hierarchy, meaning, and atmosphere. Preserve confirmed brand and semantic conventions; do not replace a visual world under the guise of colorizing it.
@@ -168,9 +180,11 @@ Screen benchmarks only. Sample actual backgrounds. Proof print separately.
 
 ## 7 · Fill the templates
 
-Choose a base and one compatible treatment for the poster. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
+Choose one base. Style studies help refine the direction. Add a portrait or type treatment only if it serves the brief. Replace brackets, omit unused fields and attach the approved copy, typography and colors. Print only approved lines. Brief overrides examples. Use the filled prompt with ImageGen to create the complete first draft, including all lettering and artwork.
 
 ### ImageGen production prompt
+
+Choose this detailed base to coordinate reference images, lighting, materials and exact lettering.
 
 - For complex requests, use short labeled lines instead of one long paragraph.
 
@@ -192,6 +206,8 @@ Avoid: <negative constraints>
 
 ### Seven-line base
 
+Use this compact base when the subject and design direction are already clear.
+
 Format, subject, style, exact wording, typography, palette, and exclusions.
 
 ~~~text
@@ -206,23 +222,15 @@ Avoid [unwanted effects], additional text, mockups, watermarks.
 
 ### Style studies
 
+Explore a visual tradition here if the brief leaves the style open.
+
 Minimalism / maximalism / futuristic / vector / collage / retro / cyberpunk / pop art / glass / clay / pixel / editorial / Y2K / Swiss / surrealism / bohemian / Victorian / graffiti / aurora / handwriting.
 
 Vary style alone to compare treatments. Try [style A] with [specific property of B] or restyle [reference].
 
-### Period print
-
-Specify poster type, era, subject, colors, lettering, print look, exact title, and format.
-
-~~~text
-[kind] · [place + landmark] · [small figure for scale]
-[era + shapes] · [three inks] · [letterforms] · [process + wear]
-"[exact title]" [position] · [ratio]
-~~~
-
-1900 Art Nouveau / 1925 Art Deco / 1930 Bauhaus / 1955 midcentury / 1968 psychedelic / 1975 retro / 1985 neon / 1995 rave. Change decade alone. Try lithographic grain, screenprint misregistration, dry letterpress or photocopied halftone.
-
 ### Event and announcement
+
+Choose this base when practical details need dedicated space alongside the main image.
 
 Combine subject, exact text, layout, style, color, and aspect ratio in a single prompt.
 
@@ -239,6 +247,8 @@ Café [special / price] · sale [offer / deadline] · workshop [skill / material
 
 ### Editorial portrait · oversized letter
 
+Use a letter from the title to frame the portrait and create depth.
+
 - Subject: [Model, outfit, pose]
 - Headline: [Your title]
 - Accent color: [Your color]
@@ -252,22 +262,9 @@ Optional pose
 An adult East Asian female model reclining naturally in a stylish designer armchair. Shot from a dramatic low angle with a 20–24mm wide-angle lens. One leg extends toward the camera, making the foreground shoe appear dramatically enlarged while keeping the body anatomically correct and the face beautifully detailed.
 Photography: A realistic adult fashion model with natural skin texture, elegant proportions, sophisticated styling, and authentic fabric details. Soft studio lighting, refined editorial photography.
 
-### Photography with hand-drawn elements
-
-[Customize]
-- Subject: [Model, outfit, pose]
-- Hand-drawn element: [Cape / Ribbon / Petals / Fashion sketch]
-- Headline: [Your title]
-- Subtitle: [Short phrase]
-- Accent color: [Your color]
-
-Sketch Integration: Transform part of the real garment into oversized, flowing black ink outlines. The drawn elements should extend naturally from the clothing, creating a striking transition between reality and illustration. Use clean, continuous lines with varied thickness, exaggerated scale, and strong visual movement.
-Composition: Warm ivory background, dramatic asymmetry, generous negative space, and a restrained color palette. Keep the photographic subject and illustrated elements visually balanced.
-Typography: Integrate a large, elegant serif headline directly into the composition. Allow subtle overlaps between letters, hand-drawn lines, and the subject. Keep supporting text minimal and naturally positioned.
-
-Avoid existing magazine logos, rigid layouts, excessive text, random scribbles, cartoon effects, plastic skin, and CGI aesthetics.
-
 ### Type interacting with the subject
+
+Choose this treatment when the words can participate in the scene without losing legibility.
 
 TITLE: [insert title]
 SUBJECT: [describe the model, outfit, hairstyle and pose]
@@ -282,26 +279,9 @@ Use an asymmetric editorial grid, bold cropping, generous negative space and str
 Keep the palette restrained. Use mostly neutral tones such as ivory, soft gray, black or muted blue, with only one dominant accent color.
 Avoid meaningless filler text, excessive decoration, numbered labels, Vol or Issue numbering, sparkle symbols, random logos, cluttered layouts, cheap gradients and repetitive poster formulas.
 
-### Photo and layered paper
-
-Turn a supplied photo into a split composition. Preserve the original subject in one section, reinterpret it as layered paper art in another, and use a reduced palette, negative space, and restrained editorial text to keep the subject readable.
-
-[photo] · [subject] · "[title]" · [2–4 approved supporting groups where supplied]
-
-Use a layout split into two equal halves, with the top and bottom each taking exactly 50% of the frame.
-
-The top half should preserve the original photo. Keep the main subject unchanged, along with realistic texture, natural lighting and shadow, and the original color atmosphere. Apply only subtle editorial color grading so the image feels like art magazine photography, an independent publication, or exhibition photography. You may gently extend the sky, ground, or surrounding background to fit the composition, but do not stretch, distort, or alter the subject.
-The bottom half should reinterpret the most recognizable subject, silhouette, pose, and scene relationship from the photo as a minimalist layered paper-cut or paper-sculpture composition. Use one main subject as the visual anchor. Rebuild the key contours, proportions, and structure through folding, cutting, layering, and masking rather than copying every detail literally. Translate a few supporting environmental elements into foreground, midground, and background paper layers.
-Use scale contrast, negative space, clean alignment, and front-back masking to keep the subject instantly readable while maintaining a restrained editorial composition.
-Build the color palette from the most distinctive and vivid colors in the original photo, then reduce them into a limited and harmonious paper palette. Use a warm ivory or light paper base, supported by a few stronger colors, darker structural tones, soft overlays, and minimal accent colors. The material should feel like fine matte cardstock with visible paper fibers, clean edges, and soft contact shadows under natural diffused light. Emphasize a real handmade tactile quality.
-Avoid glossy plastic 3D effects, cheap craft-paper looks, neon colors, and complex gradients.
-Integrate the typography into the composition so it interacts with the paper-cut forms. Align it along paper edges, silhouettes, geometric axes, or negative space. You may use horizontal, vertical, or rotated text, wide letter spacing, edge alignment, corner placement, cross-block placement, embedded text, or masked overlaps. The main title can have a subtle paper-cut or folded-paper character, while the supporting text should stay thin, modern, and restrained.
-
-### Photo and miniature painting
-
-[photo above, equal halves] · [preserve pose, face, light and spatial relationships, extend surroundings only]. Below, center [subject] at 10–20% of lower half on warm rough paper. Loose handmade acrylic shapes in ≤4 sampled colors. Beneath, "[caption]" in small lowercase Cormorant Garamond Italic, #6B665C, tracking +40–60, centered, no effects.
-
 ## 8 · Inspect the poster
+
+Check for visible defects, distinguish deliberate choices from errors, then test which elements earn their space.
 
 Inspect the complete page at its intended viewing distance, then examine native-resolution detail crops. Blindly transcribe and compare every character, digit, punctuation mark and extra word. Check edges, alignment, kerning, likeness, anatomy, small requested illustrations and all facts. OCR alone fails.
 
@@ -399,6 +379,8 @@ Score with visible evidence. Specific idea 30%, type and copy 25%, integration 2
 
 ## 9 · Revise and verify
 
+Use the first prompt for visual corrections and the second for exact text repairs.
+
 After generation, ask ImageGen to change one incorrect element while preserving the rest.
 
 Iterate against your own rejects.
@@ -423,6 +405,8 @@ Constraints: change only the text; preserve layout, typography, spacing, and hie
 Always make a visibly different full-page ImageGen revision after inspecting the first draft. If generic, replace the premise. Repeat inspection after every revision. Keep the strongest. Require two clean inspections. At a real limit report DRAFT with unresolved checks.
 
 ## 10 · Deliver
+
+Verify the selected image and any requested export against the original brief.
 
 Before finishing:
 
